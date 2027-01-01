@@ -10,8 +10,8 @@ import json
 # IMPORTANT: Make sure these match your 'ollama list' output exactly!
 MODELS = ["qwen2.5:0.5b", "qwen2.5:3b"]
 CONCURRENCY_LEVELS = [1, 2, 4, 8]
-PROMPT = "Write a short story about a robot learning to paint."
-MAX_TOKENS = 150
+PROMPT = "Hello"
+MAX_TOKENS = 10
 # ---------------------
 
 
