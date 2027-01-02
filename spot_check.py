@@ -26,7 +26,8 @@ async def ask(session, name, prompt):
         "messages": [{"role": "user", "content": prompt}],
         "stream": False,
         "keep_alive": "10m",
-        "options": {"num_predict": 200},
+        # Leave enough room for complete arithmetic and code answers.
+        "options": {"num_predict": 350},
     }
     try:
         async with session.post(f"{OLLAMA_URL}/api/chat", json=payload) as response:
